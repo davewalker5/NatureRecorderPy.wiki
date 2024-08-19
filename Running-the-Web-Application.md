@@ -1,10 +1,10 @@
+These instructions describe how to run the application from a local working copy of the repository. For instructions on how to run the pre-built container image, see the section on "Docker and Docker Compose".
+
 ## Pre-requisites
 
 To create the database for the first time, a virtual environment should be created, the requirements should be installed from the "requirements.txt" file using pip and the environment should be activated.
 
 ## Running the Application
-
-These instructions describe how to run the application from a local working copy of the repository. For instructions on how to run the pre-built container image, see the section on "Docker and Docker Compose".
 
 To run the web-based application in the Flask development web server, first open a terminal window and then change to the enter the "src/naturerec_web" folder. Then, run the following commands:
 
