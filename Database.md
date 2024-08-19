@@ -2,7 +2,7 @@
 
 ![Nature Recorder Database Diagram](https://github.com/davewalker5/NatureRecorderPy/blob/main/docs/source/naturerec_model/images/schema.png)
 
-Further details are provided in the documentation within the repository. Please see the section on generating the documentation for more information.
+Further details are provided in the documentation within the repository. Please see the section on generating the project documentation for more information.
 
 ## Pre-requisites
 
