@@ -14,7 +14,7 @@ To run the application in Docker:
 
 When completed, the folder structure should look as follows:
 
-<img src="https://github.com/davewalker5/NatureRecorderPy/blob/main/diagrams/nature-recorder-folder.png" alt="Nature Recorder Folder" width="600">
+<img src="https://github.com/davewalker5/NatureRecorderPy/blob/main/diagrams/flight-recorder-folder.png" alt="Flight Recorder Folder" width="600">
 
 ## .env Environment File
 
@@ -46,6 +46,7 @@ services:
   nature-ui:
     container_name: naturerecorder
     image: davewalker5/naturerecorderpy:latest
+    platform: linux/amd64
     restart: always
     ports:
       - "8085:5000"
