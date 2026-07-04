@@ -55,7 +55,7 @@ services:
 ```
 
 - Make sure the port number, 8085 in this example, is an unused port on the local machine
-- The example assumes that the Docker Compose file, database and RapidAPI key files are in the following folder:
+- The example assumes that the Nature Recorder database is in the following folder:
 
 ```
 C:\MyApps\NatureRecorder
